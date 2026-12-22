@@ -2,6 +2,27 @@
 
 Библиотека разделяет каждую эмоцию на **3 независимые пронумерованные части** и связывает их через единую таблицу ключей.
 
+## Установка и скачивание
+
+### Вариант 1: Через `platformio.ini` (рекомендуется)
+Добавьте репозиторий в `lib_deps` вашего проекта PlatformIO:
+```ini
+lib_deps =
+    bodmer/TFT_eSPI@^2.5.43
+    https://github.com/The-Three-Empires/EmotionLib.git
+```
+
+### Вариант 2: Через Git
+```bash
+cd lib
+git clone https://github.com/The-Three-Empires/EmotionLib.git
+```
+
+### Вариант 3: Скачать ZIP вручную
+1. Нажмите зелёную кнопку **Code → Download ZIP** на странице репозитория.
+2. Распакуйте архив в папку `lib/EmotionLib/` вашего проекта (в корне библиотеки должны лежать `library.json`, `README.md`, папки `include/` и `src/`).
+3. Подключите библиотеку в коде: `#include <EmotionLib.h>`.
+
 ## Структура файлов (`lib/EmotionLib/include/` и `lib/EmotionLib/src/`)
 
 | Файл | Назначение |
